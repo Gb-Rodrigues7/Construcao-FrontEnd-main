@@ -1,5 +1,4 @@
 :root {
-  /* 🎭 Tons de Cinza (cores dinâmicas que mudam entre claro/escuro) */
   --gray-100: #e6e9f0;
   /* Cinza mais claro (usado para fundos no modo escuro) */
   --gray-200: #d0d6e3;
@@ -14,9 +13,9 @@
   --gray-900: #0a0f1a;
   /* Fundo principal do site */
 
-  --primary-light: #ff6200;
-  --primary: #9b6314;
-  --primary-dark: #5f4106;
+  --primary-light: #fb680d;
+  --primary: #935d12;
+  --primary-dark: #583d07;
 
   /* 🔗 Links */
   --link-color: #1070b9;
@@ -51,7 +50,7 @@
   /* Texto sobre fundo informativo */
 
   /* 📝 Cores do Texto (dinâmicas) */
-  --text-default: #e6e9f0;
+  --text-default: #eeeff1;
   /* Cor padrão do texto */
   --text-muted: #aab3cc;
   /* Texto menos importante (placeholders, labels, etc.) */
@@ -81,7 +80,7 @@
   --gray-100: #0a0f1a;
   /* Cinza mais escuro */
   --gray-200: #181f2e;
-  --gray-300: #272f43;
+  --gray-300: #323642;
   --gray-400: #363d56;
   --gray-500: #454f6a;
   --gray-600: #555f7d;
@@ -96,9 +95,9 @@
   --text-muted: #272f43;
   /* Texto menos importante */
   /* 🔗 Links no modo claro */
-  --link-color: #9e09ae;
-  --link-hover: #5e065f;
+  --link-color: #c90adf;
+  --link-hover: #750777;
   /* 🔔 Toastify no modo claro */
   --toastify-text-color-light: #e6e9f0;
-  --toastify-text-color-dark: #e6e9f0;
+  --toastify-text-color-dark: #e6e9f0; 
 }
