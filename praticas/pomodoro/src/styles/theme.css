@@ -1,5 +1,4 @@
 :root {
-  /* 🎭 Tons de Cinza (cores dinâmicas que mudam entre claro/escuro) */
   --gray-100: #e6e9f0;
   /* Cinza mais claro (usado para fundos no modo escuro) */
   --gray-200: #d0d6e3;
@@ -81,7 +80,7 @@
   --gray-100: #0a0f1a;
   /* Cinza mais escuro */
   --gray-200: #181f2e;
-  --gray-300: #272f43;
+  --gray-300: #323642;
   --gray-400: #363d56;
   --gray-500: #454f6a;
   --gray-600: #555f7d;
@@ -100,5 +99,5 @@
   --link-hover: #750777;
   /* 🔔 Toastify no modo claro */
   --toastify-text-color-light: #e6e9f0;
-  --toastify-text-color-dark: #e6e9f0;
+  --toastify-text-color-dark: #e6e9f0; 
 }
